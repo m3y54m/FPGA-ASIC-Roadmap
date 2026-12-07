@@ -451,6 +451,7 @@ When a design moves from a development board to custom hardware, you need to und
 
 - [📝 7 Series FPGAs Configuration User Guide (UG470)](https://docs.amd.com/v/u/en-US/ug470_7Series_Config)
 - [📝 UltraScale Architecture PCB Design User Guide (UG583)](https://docs.amd.com/r/en-US/ug583-ultrascale-pcb-design)
+- [📝 4-to-16 Layer High-Speed PCB Stackup and Reference Plane Selection - Tovior](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/)
 
 #### 🔵 FPGA Bitstream Documentation and Open Toolchains
 
