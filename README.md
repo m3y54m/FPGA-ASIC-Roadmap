@@ -451,6 +451,7 @@ When a design moves from a development board to custom hardware, you need to und
 
 - [📝 7 Series FPGAs Configuration User Guide (UG470)](https://docs.amd.com/v/u/en-US/ug470_7Series_Config)
 - [📝 UltraScale Architecture PCB Design User Guide (UG583)](https://docs.amd.com/r/en-US/ug583-ultrascale-pcb-design)
+- [📝 High-Speed SerDes PCB Insertion Loss Budget and Backdrill Guide - Tovior](https://tovior.com/resources/25g-112g-pam4-serdes-pcb-insertion-loss-budget-guide/)
 
 #### 🔵 FPGA Bitstream Documentation and Open Toolchains
 
